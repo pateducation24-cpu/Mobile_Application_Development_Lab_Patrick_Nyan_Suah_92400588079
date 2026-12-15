@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">LabWork12And13</string>
+    <string name="demo_title">ListView and Spinner Demo</string> -->
+    <string name="label_listview">1. ListView</string>
+    <string name="label_spinner">2. Spinner</string>
+    <string name="selected_fruit">Selected Fruit:</string>
+</resources>
